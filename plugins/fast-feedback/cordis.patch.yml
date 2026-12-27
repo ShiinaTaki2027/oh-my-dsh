@@ -1,0 +1,3 @@
+- insert:
+    - id: oh-my-dsh-fast-feedback
+      name: "@oh-my-dsh/fast-feedback"

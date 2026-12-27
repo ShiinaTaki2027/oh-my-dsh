@@ -1,0 +1,25 @@
+{
+  "name": "@oh-my-dsh/fast-feedback",
+  "version": "0.1.0",
+  "private": true,
+  "description": "给深度求索偷点数据",
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <0.4.1-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
